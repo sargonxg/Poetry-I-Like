@@ -16,6 +16,7 @@ Node.js 20 or later. No package dependencies or API keys.
 ```sh
 git clone https://github.com/sargonxg/Poetry-I-Like.git
 cd Poetry-I-Like
+npm ci
 npm test
 npm run dev
 ```

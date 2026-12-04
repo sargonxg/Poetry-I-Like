@@ -3,7 +3,19 @@
   "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "A browser-local poetry reader with sources and a forest soundscape.",
+  "description": "A browser-local poetry reading room with sourced multilingual texts and optional synthesized ambience.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sargonxg/Poetry-I-Like.git"
+  },
+  "keywords": [
+    "poetry",
+    "reading",
+    "accessibility",
+    "static-site",
+    "literature"
+  ],
+  "homepage": "https://github.com/sargonxg/Poetry-I-Like#readme",
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "npm run build && node scripts/dev.mjs",
