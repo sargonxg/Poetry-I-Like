@@ -1,8 +1,8 @@
 # Poetry I Like
 
-A browser reading room with **145 complete poems by 126 poets**, including 10
-Italian, 10 French and 10 Polish originals with English translations. Nine modern
-favourites link to readable editions. They are counted separately from poems.
+A quiet browser reading room with **145 complete poems by 126 poets**, including
+**10 Italian, 10 French and 10 Polish originals** with English translations. Nine
+modern favourites link to readable editions. They are counted separately from poems.
 
 Search a remembered line, choose a language or theme, save a poem, or read a
 shuffled shelf without repeats. Original, English and side-by-side views keep
@@ -18,13 +18,25 @@ git clone https://github.com/sargonxg/Poetry-I-Like.git
 cd Poetry-I-Like
 npm ci
 npm test
+npm run build
 npm run dev
 ```
 
-Open http://127.0.0.1:5175. `npm run build` creates a self-contained
-`dist/index.html`, including the collection, Source Serif 4, illustration and
-reader. It also opens directly as a local file. External edition links need an
-internet connection; reading and locally synthesized sound do not.
+Open http://127.0.0.1:5175.
+
+| Command | What it does |
+| --- | --- |
+| `npm ci` | Install from the lockfile (scripts only; no runtime npm deps) |
+| `npm test` | Builds `dist/`, then checks collection, reader helpers and CSP |
+| `npm run build` | Writes a self-contained `dist/index.html` |
+| `npm run dev` | Rebuilds and serves on http://127.0.0.1:5175 |
+| `npm run smoke` | Builds and asserts `dist/` plus key UI strings |
+
+A short walkthrough with the same commands lives in [docs/TOUR.md](docs/TOUR.md).
+`npm run build` creates a self-contained `dist/index.html`, including the
+collection, Source Serif 4, illustration and reader. It also opens directly as a
+local file. External edition links need an internet connection; reading and
+locally synthesized sound do not.
 
 ## Read and return
 
@@ -70,6 +82,10 @@ Deploy only `dist/`. A Workers Static Assets configuration is included; it does
 not activate a route, configure authentication or set a spending cap. An
 owner-private copy needs whole-host Cloudflare Access configured separately.
 No database, bucket, backend, subscription or scheduled work is required.
+
+**Owner note:** package and GitHub About currently point at this README
+(`…/Poetry-I-Like#readme`), not a separate live demo. A public demo URL must be
+set in GitHub **About → Website**; that field cannot be changed via git.
 
 ## Verification
 
