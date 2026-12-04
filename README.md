@@ -1,5 +1,7 @@
 # Poetry I Like
 
+[![CI](https://github.com/sargonxg/Poetry-I-Like/actions/workflows/check.yml/badge.svg)](https://github.com/sargonxg/Poetry-I-Like/actions/workflows/check.yml)
+
 A quiet browser reading room with **145 complete poems by 126 poets**, including
 **10 Italian, 10 French and 10 Polish originals** with English translations. Nine
 modern favourites link to readable editions. They are counted separately from poems.
