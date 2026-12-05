@@ -1,5 +1,7 @@
 # Poetry I Like
 
+[Why this repo](docs/ADVANTAGE.md)
+
 [![CI](https://github.com/sargonxg/Poetry-I-Like/actions/workflows/check.yml/badge.svg)](https://github.com/sargonxg/Poetry-I-Like/actions/workflows/check.yml)
 
 A quiet browser reading room with **145 complete poems by 126 poets**, including
