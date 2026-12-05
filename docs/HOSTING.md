@@ -31,6 +31,20 @@ Pages serves public files; do not commit private notes or credentials into
 `dist/`. Reading and locally synthesized sound work offline once the files are
 fetched; external edition links still need the network.
 
+
+## Automated Pages workflow
+
+This repository ships `.github/workflows/pages.yml`:
+
+1. `npm ci`
+2. `npm run smoke`
+3. `npm run build`
+4. Upload `dist/` via `actions/upload-pages-artifact` and deploy with `actions/deploy-pages`
+
+Enable GitHub Pages (Settings → Pages → Source: **GitHub Actions**) once, then the workflow on `main` keeps the site updated. Set **About → Website** to the Pages URL manually after the first green deploy — that field is owner-controlled.
+
+Local verify path remains [GOLDEN_PATH.md](GOLDEN_PATH.md) (`npm run smoke` → `npm run preview`).
+
 ## Any other static host
 
 Copy `dist/` to Cloudflare Pages, Netlify, an S3/object bucket with static
