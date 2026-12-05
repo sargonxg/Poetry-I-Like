@@ -1,5 +1,7 @@
 # Poetry I Like
 
+
+**Verify in ~10 minutes:** [docs/GOLDEN_PATH.md](docs/GOLDEN_PATH.md)
 [Why this repo](docs/ADVANTAGE.md)
 
 [![CI](https://github.com/sargonxg/Poetry-I-Like/actions/workflows/check.yml/badge.svg)](https://github.com/sargonxg/Poetry-I-Like/actions/workflows/check.yml)
