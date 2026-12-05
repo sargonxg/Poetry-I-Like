@@ -19,6 +19,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "npm run build && node scripts/dev.mjs",
+    "preview": "./scripts/preview.sh",
     "test": "npm run build && node --test tests/*.test.mjs",
     "smoke": "node scripts/smoke.mjs"
   },

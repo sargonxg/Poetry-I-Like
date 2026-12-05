@@ -34,13 +34,14 @@ Open http://127.0.0.1:5175.
 | `npm test` | Builds `dist/`, then checks collection, reader helpers and CSP |
 | `npm run build` | Writes a self-contained `dist/index.html` |
 | `npm run dev` | Rebuilds and serves on http://127.0.0.1:5175 |
+| `npm run preview` | Builds and serves `dist/` on http://127.0.0.1:8772 (`./scripts/preview.sh`) |
 | `npm run smoke` | Builds and asserts `dist/` plus key UI strings |
 
 A short walkthrough with the same commands lives in [docs/TOUR.md](docs/TOUR.md).
-`npm run build` creates a self-contained `dist/index.html`, including the
-collection, Source Serif 4, illustration and reader. It also opens directly as a
-local file. External edition links need an internet connection; reading and
-locally synthesized sound do not.
+Static publish steps: [docs/HOSTING.md](docs/HOSTING.md). `npm run build` creates a
+self-contained `dist/index.html`, including the collection, Source Serif 4,
+illustration and reader. It also opens directly as a local file. External edition
+links need an internet connection; reading and locally synthesized sound do not.
 
 ## Read and return
 
@@ -82,10 +83,12 @@ them. Source Serif 4 is by Adobe, distributed under its retained OFL licence.
 npm run build
 ```
 
-Deploy only `dist/`. A Workers Static Assets configuration is included; it does
-not activate a route, configure authentication or set a spending cap. An
-owner-private copy needs whole-host Cloudflare Access configured separately.
-No database, bucket, backend, subscription or scheduled work is required.
+Deploy only `dist/`. Step-by-step for GitHub Pages or any static host:
+[docs/HOSTING.md](docs/HOSTING.md). A Workers Static Assets configuration is
+included; it does not activate a route, configure authentication or set a
+spending cap. An owner-private copy needs whole-host Cloudflare Access
+configured separately. No database, bucket, backend, subscription or scheduled
+work is required.
 
 **Owner note:** package and GitHub About currently point at this README
 (`…/Poetry-I-Like#readme`), not a separate live demo. A public demo URL must be
