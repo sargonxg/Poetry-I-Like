@@ -1,5 +1,7 @@
 # Poetry I Like
 
+[Open the poetry reader](https://sargonxg.github.io/Poetry-I-Like/)
+
 
 **Verify in ~10 minutes:** [docs/GOLDEN_PATH.md](docs/GOLDEN_PATH.md)
 [Why this repo](docs/ADVANTAGE.md)
@@ -92,9 +94,7 @@ spending cap. An owner-private copy needs whole-host Cloudflare Access
 configured separately. No database, bucket, backend, subscription or scheduled
 work is required.
 
-**Owner note:** package and GitHub About currently point at this README
-(`…/Poetry-I-Like#readme`), not a separate live demo. A public demo URL must be
-set in GitHub **About → Website**; that field cannot be changed via git.
+The [published GitHub Pages site](https://sargonxg.github.io/Poetry-I-Like/) uses this repository’s static build.
 
 ## Verification
 
