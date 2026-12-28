@@ -15,7 +15,7 @@
     "static-site",
     "literature"
   ],
-  "homepage": "https://github.com/sargonxg/Poetry-I-Like#readme",
+  "homepage": "https://sargonxg.github.io/Poetry-I-Like/",
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "npm run build && node scripts/dev.mjs",
